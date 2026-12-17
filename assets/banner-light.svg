@@ -14,7 +14,7 @@
 </style>
 <g clip-path="url(#banner-light-frame)">
 <rect width="1200" height="340" fill="#FFFFFF"/>
-<circle cx="62" cy="40" r="6" fill="#EF4444"/><circle cx="82" cy="40" r="6" fill="#F59E0B"/><circle cx="102" cy="40" r="6" fill="#10B981"/>
+<circle cx="62" cy="40" r="6" fill="#59636E" fill-opacity=".35"/><circle cx="82" cy="40" r="6" fill="#59636E" fill-opacity=".35"/><circle cx="102" cy="40" r="6" fill="#59636E" fill-opacity=".35"/>
 <text class="up" style="animation-delay:.1s" x="56" y="98" font-family="'JetBrains Mono','Fira Code',ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#047857">$ whoami<tspan class="cursor" fill="#59636E"> _</tspan></text>
 <text class="up" style="animation-delay:.3s" x="56" y="160" font-family="-apple-system,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5" fill="#1F2328">Kasyiful Kurobi Alqorrosyai'</text>
 <text class="role" style="animation-delay:0s;opacity:1" x="56" y="206" font-family="-apple-system,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#047857">Junior Odoo Developer</text><text class="role" style="animation-delay:3s;opacity:0" x="56" y="206" font-family="-apple-system,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#047857">Fullstack Web Developer</text><text class="role" style="animation-delay:6s;opacity:0" x="56" y="206" font-family="-apple-system,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#047857">Mobile Developer</text>
