@@ -5,6 +5,11 @@ on:
   schedule:
     - cron: "0 18 * * *" # every day, 18:00 UTC (01:00 WIB)
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - profile-3d-settings.json
+      - .github/workflows/profile-3d.yml
 
 permissions:
   contents: write
